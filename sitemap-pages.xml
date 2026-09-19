@@ -11,6 +11,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://yeomchang-karaoke-note.cityjot.shop/posts.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://yeomchang-karaoke-note.cityjot.shop/posts/gemini-coverage-20260719-0390.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -42,11 +47,6 @@
   </url>
   <url>
     <loc>https://yeomchang-karaoke-note.cityjot.shop/posts/gemini-coverage-20260722-0350.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://yeomchang-karaoke-note.cityjot.shop/posts.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
