@@ -3,4 +3,3 @@ Allow: /
 
 Sitemap: https://yeomchang-karaoke-note.cityjot.shop/sitemap.xml
 Sitemap: https://yeomchang-karaoke-note.cityjot.shop/sitemap-pages.xml
-
